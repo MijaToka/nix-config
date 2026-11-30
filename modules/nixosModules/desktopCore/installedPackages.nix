@@ -7,6 +7,7 @@
   flake.nixosModules.installedPackages = moduleWithSystem (
     { inputs', ... }: { pkgs, ... }: {
       imports = with self.nixosModules; [
+        emacs
         nvim
         mpv
       ];
