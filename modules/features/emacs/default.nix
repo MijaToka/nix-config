@@ -12,7 +12,6 @@
       #  nixpkgs.overlays = [ inputs.nix-doom-emacs-unstraightened.overlays.default ];
       environment.systemPackages = with pkgs; [
         ripgrep
-        git
       ];
     }
   );
