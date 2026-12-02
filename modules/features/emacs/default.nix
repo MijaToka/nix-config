@@ -1,6 +1,6 @@
 { moduleWithSystem, inputs, ... }: {
   flake.nixosModules.emacs = moduleWithSystem (
-    { self', ... }: { pkgs, ... }: {
+    _: { pkgs, ... }: {
       services.emacs = {
         enable = true;
         package = pkgs.emacs-pgtk;
@@ -9,19 +9,10 @@
         #      doomLocalDir = "~/.local/share/nix-doom";
         #    };
       };
-      #  nixpkgs.overlays = [ inputs.nix-doom-emacs-unstraightened.overlays.default ];
-      environment.systemPackages = with pkgs; [
-        ripgrep
-      ];
     }
   );
   perSystem =
-    {
-      pkgs,
-      lib,
-      self',
-      ...
-    }:
+    { pkgs, ... }:
     {
       packages.emacs = inputs.wrapper-modules.wrappers.emacs.wrap { inherit pkgs; };
     };
