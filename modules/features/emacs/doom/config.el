@@ -84,3 +84,8 @@
 
 (setq tramp-ssh-controlmaster-options "")
 (setq tramp-verbose 10)
+(use-package ox-reveal)
+(use-package ox-reveal-layouts
+  :ensure t
+  :after (ox-reveal)
+  :bind (("C-c r l" . ox-reveal-layouts-menu)))
