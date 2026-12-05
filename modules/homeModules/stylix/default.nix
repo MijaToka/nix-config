@@ -5,6 +5,7 @@
       imports = [ inputs.stylix.homeModules.stylix ];
       stylix = {
         enable = true;
+        overlays.enable = false;
         # base16Scheme = "${pkgs.base16-schemes}/share/themes/gruvbox-dark-medium.yaml";
         polarity = "dark";
 

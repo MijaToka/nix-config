@@ -1,14 +1,14 @@
-{ inputs, moduleWithSystem, ... }: {
+{ moduleWithSystem, ... }: {
   flake.homeModules.umbriel = moduleWithSystem (
-    { inputs', ... }: { lib, pkgs, ... }: {
-      imports = [ inputs.umbriel.homeModules.default ];
+    _: { lib, pkgs, ... }: {
+      imports = [ ./_homeModule.nix ];
 
       programs.umbriel = {
         enable = true;
         settings = {
           general = {
             autostart = [
-              "${lib.getExe inputs'.noctalia.packages.default}"
+              "${lib.getExe pkgs.noctalia}"
               "${lib.getExe pkgs.easyeffects} -w"
             ];
             mod_key = "Super";

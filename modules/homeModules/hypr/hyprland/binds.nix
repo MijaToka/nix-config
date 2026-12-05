@@ -9,7 +9,7 @@
         let
           luaInLine = lib.generators.mkLuaInline;
           mkVar = value: { _var = value; };
-          noctaliaExe = lib.getExe inputs'.noctalia.packages.default;
+          noctaliaExe = lib.getExe pkgs.noctalia;
         in
         {
           terminal = mkVar "${lib.getExe pkgs.kitty}";

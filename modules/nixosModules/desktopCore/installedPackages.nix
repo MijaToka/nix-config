@@ -124,7 +124,7 @@
             sc-controller # Steam game controller
 
             unstable.ani-cli # Watch anime cli
-            zotero # Citations manager
+            # zotero # Citations manager -- Dissabled till dependencies get fixed
 
             # Communication
             zapzap

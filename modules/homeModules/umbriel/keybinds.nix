@@ -36,7 +36,7 @@
               ]
             );
 
-            noctaliaExe = lib.getExe inputs'.noctalia.packages.default;
+            noctaliaExe = lib.getExe pkgs.noctalia;
 
             inherit (lib) getExe;
           in
