@@ -5,6 +5,8 @@
       window_drag_toggle = "none";
       focus.follows_mouse = "always";
 
+      cursor.follows_focus = true;
+
       keyboard = {
         layout = "latam";
         variant = "";
